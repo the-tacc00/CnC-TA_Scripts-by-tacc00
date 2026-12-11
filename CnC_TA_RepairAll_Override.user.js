@@ -13,7 +13,7 @@
 (function() {
     'use strict';
 
-    const MIN_REPAIR_LEVEL = 10;
+    const MIN_REPAIR_LEVEL = 8;
     const BLOCK_SINGLE_REPAIRS = false; // true = also block manual (single unit) repairs of low-level units
     const LOG = '[RepairAll Override]';
 
